@@ -1,29 +1,29 @@
 {
-  "PLA": {
-    "name": "聚乳酸 (PLA)",
-    "expected_force": 5.0,
-    "force_range": [3.0, 7.0],
-    "temperature": 200,
-    "speed": 30,
+  "L1002": {
+    "name": "PolySonic PLA",
+    "expected_force": 14.0,
+    "force_range": [11.0, 15.0],
+    "temperature": 220,
+    "speed": 6.7,
     "description": "通用 3D 打印材料，易于打印",
-    "stability_threshold": 2.0
+    "stability_threshold": 1.0
   },
-  "PETG": {
-    "name": "聚对苯二甲酸乙二酯 (PETG)",
-    "expected_force": 6.0,
-    "force_range": [4.0, 8.0],
-    "temperature": 230,
-    "speed": 25,
-    "description": "高强度材料，耐用性好",
-    "stability_threshold": 2.5
+  "G235": {
+    "name": "Polymaker PETG",
+    "expected_force": 22.0,
+    "force_range": [13.0, 27.0],
+    "temperature": 240,
+    "speed": 5.3,
+    "description": "通用 3D 打印材料，易于打印",
+    "stability_threshold": 1.0
   },
-  "TPU": {
-    "name": "热塑性聚氨酯 (TPU)",
-    "expected_force": 3.0,
-    "force_range": [1.5, 4.5],
-    "temperature": 210,
-    "speed": 20,
-    "description": "柔性材料，适合制作橡胶类部件",
-    "stability_threshold": 1.5
+  "L3002": {
+    "name": "Polymaker PLA Pro",
+    "expected_force": 13.0,
+    "force_range": [11, 18],
+    "temperature": 220,
+    "speed": 5.3,
+    "description": "通用 3D 打印材料，易于打印",
+    "stability_threshold": 1.0
   }
 }
